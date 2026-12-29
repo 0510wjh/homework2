@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowDashed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/>
+    </marker>
+    <style>
+      .title { font: 700 30px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; fill: #0f172a; }
+      .subtitle { font: 400 15px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; fill: #64748b; }
+      .boxTitle { font: 700 18px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; fill: #0f172a; }
+      .boxText { font: 400 13px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; fill: #334155; }
+      .whiteTitle { font: 700 17px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; fill: #ffffff; }
+      .edgeLabel { font: 400 12px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; fill: #475569; }
+      .redLabel { font: 600 13px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; fill: #b91c1c; }
+      .stateTitle { font: 700 17px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; fill: #0f172a; }
+      .stateText { font: 400 13px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; fill: #334155; }
+      .note { font: 400 13px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", Arial, sans-serif; fill: #475569; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="620" fill="#f8fafc"/>
+  <text x="40" y="45" class="title">Homework2 · 代码文档生成多 Agent Workflow</text>
+  <text x="40" y="70" class="subtitle">输入代码文件 → 分析 → 编写文档 → 审查 → 不通过则退回修订，通过后输出文档与日志</text>
+
+  <!-- Engine bar -->
+  <rect x="360" y="88" width="520" height="46" rx="12" fill="#0f172a"/>
+  <text x="620" y="117" text-anchor="middle" class="whiteTitle">WorkflowEngine：顺序执行 + 条件路由 + 状态/日志持久化</text>
+
+  <!-- Main boxes -->
+  <rect x="30" y="190" width="130" height="80" rx="12" fill="#e2e8f0" stroke="#94a3b8"/>
+  <text x="95" y="225" text-anchor="middle" class="boxTitle">代码文件</text>
+  <text x="95" y="248" text-anchor="middle" class="boxText">输入路径</text>
+
+  <rect x="230" y="180" width="180" height="100" rx="14" fill="#dbeafe" stroke="#60a5fa"/>
+  <text x="320" y="210" text-anchor="middle" class="boxTitle">代码分析 Agent</text>
+  <text x="320" y="234" text-anchor="middle" class="boxText">CodeAnalyst</text>
+  <text x="320" y="256" text-anchor="middle" class="boxText">读取源码 → 结构化分析</text>
+
+  <rect x="460" y="180" width="180" height="100" rx="14" fill="#dcfce7" stroke="#4ade80"/>
+  <text x="550" y="210" text-anchor="middle" class="boxTitle">文档编写 Agent</text>
+  <text x="550" y="234" text-anchor="middle" class="boxText">DocWriter</text>
+  <text x="550" y="256" text-anchor="middle" class="boxText">生成 / 修订 Markdown</text>
+
+  <rect x="690" y="180" width="180" height="100" rx="14" fill="#fef3c7" stroke="#fbbf24"/>
+  <text x="780" y="210" text-anchor="middle" class="boxTitle">文档审查 Agent</text>
+  <text x="780" y="234" text-anchor="middle" class="boxText">DocReviewer</text>
+  <text x="780" y="256" text-anchor="middle" class="boxText">校验准确性 / 完整性 / 可读性</text>
+
+  <rect x="950" y="185" width="210" height="90" rx="14" fill="#ede9fe" stroke="#a78bfa"/>
+  <text x="1055" y="215" text-anchor="middle" class="boxTitle">输出结果</text>
+  <text x="1055" y="239" text-anchor="middle" class="boxText">document.md</text>
+  <text x="1055" y="259" text-anchor="middle" class="boxText">analysis / review / logs</text>
+
+  <!-- Arrows -->
+  <line x1="160" y1="230" x2="228" y2="230" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="410" y1="230" x2="458" y2="230" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="435" y="218" text-anchor="middle" class="edgeLabel">analysis_ready</text>
+
+  <line x1="640" y1="230" x2="688" y2="230" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="665" y="218" text-anchor="middle" class="edgeLabel">document_drafted</text>
+
+  <line x1="870" y1="230" x2="948" y2="230" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="905" y="218" text-anchor="middle" class="edgeLabel">approved=true</text>
+
+  <!-- Rejection loop -->
+  <path d="M 780 280 L 780 330 L 550 330 L 550 282" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrowRed)"/>
+  <text x="665" y="320" text-anchor="middle" class="redLabel">approved=false → 退回修订（iteration &lt; max_iterations）</text>
+
+  <!-- Shared state -->
+  <rect x="230" y="390" width="640" height="150" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-dasharray="6 5"/>
+  <text x="250" y="420" class="stateTitle">WorkflowState · 共享状态</text>
+  <text x="250" y="446" class="stateText">artifacts：analysis / doc_draft / review / final_document</text>
+  <text x="250" y="468" class="stateText">messages：analysis_ready / document_drafted / review_result</text>
+  <text x="250" y="490" class="stateText">agent_status：running / done / failed</text>
+  <text x="250" y="512" class="stateText">events / errors：执行日志与错误留痕</text>
+
+  <!-- Dashed state links -->
+  <line x1="320" y1="280" x2="320" y2="388" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#arrowDashed)"/>
+  <line x1="550" y1="280" x2="550" y2="388" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#arrowDashed)"/>
+  <line x1="780" y1="280" x2="780" y2="388" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#arrowDashed)"/>
+
+  <!-- Footer notes -->
+  <text x="230" y="572" class="note">复用 Homework1：read_file_tool（读取源码） + llm_call（调用 DeepSeek API）</text>
+  <text x="230" y="596" class="note">输出目录：outputs/&lt;run_id&gt;/document.md、analysis.json、review.json、messages.jsonl、events.jsonl、run.log、state.json</text>
+</svg>

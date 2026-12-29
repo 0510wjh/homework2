@@ -1,0 +1,23 @@
+{"time": "2026-12-29T09:11:01+08:00", "event": "workflow_started", "steps": ["analyze", "write", "review"], "mode": "real"}
+{"time": "2026-12-29T09:11:01+08:00", "event": "step_started", "step": "analyze", "agent": "code_analyst", "iteration": 0}
+{"time": "2026-12-29T09:11:01+08:00", "event": "agent_status", "agent": "code_analyst", "status": "running"}
+{"time": "2026-12-29T09:11:01+08:00", "event": "agent_started", "agent": "code_analyst"}
+{"time": "2026-12-29T09:11:02+08:00", "event": "tool_call", "agent": "code_analyst", "tool": "read_file_tool", "path": "C:\\Users\\awjdf\\OneDrive\\Desktop\\2412190703吴家豪\\code_explain_agent\\test_code.py"}
+{"time": "2026-12-29T09:11:05+08:00", "event": "message_sent", "sender": "code_analyst", "recipient": "doc_writer", "kind": "analysis_ready", "iteration": 0}
+{"time": "2026-12-29T09:11:05+08:00", "event": "agent_status", "agent": "code_analyst", "status": "done"}
+{"time": "2026-12-29T09:11:05+08:00", "event": "step_finished", "step": "analyze", "agent": "code_analyst", "status": "done", "summary": "完成代码分析：1 个函数，0 个类", "iteration": 0}
+{"time": "2026-12-29T09:11:05+08:00", "event": "step_started", "step": "write", "agent": "doc_writer", "iteration": 0}
+{"time": "2026-12-29T09:11:05+08:00", "event": "agent_status", "agent": "doc_writer", "status": "running"}
+{"time": "2026-12-29T09:11:05+08:00", "event": "agent_started", "agent": "doc_writer", "iteration": 0}
+{"time": "2026-12-29T09:11:12+08:00", "event": "message_sent", "sender": "doc_writer", "recipient": "doc_reviewer", "kind": "document_drafted", "iteration": 0}
+{"time": "2026-12-29T09:11:12+08:00", "event": "agent_status", "agent": "doc_writer", "status": "done"}
+{"time": "2026-12-29T09:11:12+08:00", "event": "step_finished", "step": "write", "agent": "doc_writer", "status": "done", "summary": "生成文档 3097 字符", "iteration": 0}
+{"time": "2026-12-29T09:11:12+08:00", "event": "step_started", "step": "review", "agent": "doc_reviewer", "iteration": 0}
+{"time": "2026-12-29T09:11:12+08:00", "event": "agent_status", "agent": "doc_reviewer", "status": "running"}
+{"time": "2026-12-29T09:11:12+08:00", "event": "agent_started", "agent": "doc_reviewer", "iteration": 0}
+{"time": "2026-12-29T09:11:15+08:00", "event": "message_sent", "sender": "doc_reviewer", "recipient": "doc_writer", "kind": "review_result", "iteration": 0}
+{"time": "2026-12-29T09:11:15+08:00", "event": "message_sent", "sender": "doc_reviewer", "recipient": "orchestrator", "kind": "review_summary", "iteration": 0}
+{"time": "2026-12-29T09:11:15+08:00", "event": "agent_status", "agent": "doc_reviewer", "status": "done"}
+{"time": "2026-12-29T09:11:15+08:00", "event": "step_finished", "step": "review", "agent": "doc_reviewer", "status": "done", "summary": "审查通过，得分 93", "iteration": 0}
+{"time": "2026-12-29T09:11:15+08:00", "event": "review_approved", "iteration": 0}
+{"time": "2026-12-29T09:11:15+08:00", "event": "workflow_completed", "iteration": 0}

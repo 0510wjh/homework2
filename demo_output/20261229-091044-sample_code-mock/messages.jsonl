@@ -1,0 +1,7 @@
+{"sender": "code_analyst", "recipient": "doc_writer", "kind": "analysis_ready", "payload": {"summary": "示例代码包含若干函数和一个类，核心是围绕输入数据完成计算或状态处理。", "function_count": 5}, "iteration": 0, "timestamp": "2026-12-29T09:10:44+08:00"}
+{"sender": "doc_writer", "recipient": "doc_reviewer", "kind": "document_drafted", "payload": {"chars": 421, "iteration": 0}, "iteration": 0, "timestamp": "2026-12-29T09:10:44+08:00"}
+{"sender": "doc_reviewer", "recipient": "doc_writer", "kind": "review_result", "payload": {"approved": false, "score": 72, "issues": ["缺少对边界情况的说明", "运行示例不够完整"]}, "iteration": 0, "timestamp": "2026-12-29T09:10:44+08:00"}
+{"sender": "doc_reviewer", "recipient": "orchestrator", "kind": "review_summary", "payload": {"approved": false, "score": 72}, "iteration": 0, "timestamp": "2026-12-29T09:10:44+08:00"}
+{"sender": "doc_writer", "recipient": "doc_reviewer", "kind": "document_drafted", "payload": {"chars": 421, "iteration": 1}, "iteration": 1, "timestamp": "2026-12-29T09:10:44+08:00"}
+{"sender": "doc_reviewer", "recipient": "doc_writer", "kind": "review_result", "payload": {"approved": true, "score": 92, "issues": []}, "iteration": 1, "timestamp": "2026-12-29T09:10:44+08:00"}
+{"sender": "doc_reviewer", "recipient": "orchestrator", "kind": "review_summary", "payload": {"approved": true, "score": 92}, "iteration": 1, "timestamp": "2026-12-29T09:10:44+08:00"}

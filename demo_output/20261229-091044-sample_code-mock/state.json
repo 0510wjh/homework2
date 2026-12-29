@@ -1,0 +1,448 @@
+{
+  "run_id": "20261229-091044-sample_code",
+  "mode": "mock",
+  "status": "completed",
+  "input_file": "C:\\Users\\awjdf\\OneDrive\\Desktop\\2412190703吴家豪\\workflow_mvp\\examples\\sample_code.py",
+  "source_chars": 921,
+  "source_sha256": "62a1f3d471cb078845a44a295a67e568059d802c33d5e82a31e5aed2d89ed3db",
+  "max_iterations": 2,
+  "iteration": 1,
+  "started_at": "2026-12-29T09:10:44+08:00",
+  "finished_at": "2026-12-29T09:10:44+08:00",
+  "agent_status": {
+    "code_analyst": "done",
+    "doc_writer": "done",
+    "doc_reviewer": "done"
+  },
+  "errors": [],
+  "artifacts": {
+    "analysis": {
+      "summary": "示例代码包含若干函数和一个类，核心是围绕输入数据完成计算或状态处理。",
+      "language": "Python",
+      "functions": [
+        {
+          "name": "__init__",
+          "purpose": "示例函数",
+          "params": [],
+          "returns": "见源码"
+        },
+        {
+          "name": "average",
+          "purpose": "示例函数",
+          "params": [],
+          "returns": "见源码"
+        },
+        {
+          "name": "passed",
+          "purpose": "示例函数",
+          "params": [],
+          "returns": "见源码"
+        },
+        {
+          "name": "calc_sum",
+          "purpose": "示例函数",
+          "params": [],
+          "returns": "见源码"
+        },
+        {
+          "name": "grade_of",
+          "purpose": "示例函数",
+          "params": [],
+          "returns": "见源码"
+        }
+      ],
+      "classes": [
+        "Student"
+      ],
+      "flow": [
+        "读取源码",
+        "按函数和类组织逻辑",
+        "返回计算结果"
+      ],
+      "key_points": [
+        "包含函数定义，便于逐段分析",
+        "存在边界输入时需要额外校验"
+      ],
+      "risks": [
+        "示例代码可能缺少异常处理",
+        "输入类型和取值范围未做严格校验"
+      ],
+      "dependencies": [
+        "标准库"
+      ]
+    },
+    "analysis_raw": "{\"summary\": \"示例代码包含若干函数和一个类，核心是围绕输入数据完成计算或状态处理。\", \"language\": \"Python\", \"functions\": [{\"name\": \"__init__\", \"purpose\": \"示例函数\", \"params\": [], \"returns\": \"见源码\"}, {\"name\": \"average\", \"purpose\": \"示例函数\", \"params\": [], \"returns\": \"见源码\"}, {\"name\": \"passed\", \"purpose\": \"示例函数\", \"params\": [], \"returns\": \"见源码\"}, {\"name\": \"calc_sum\", \"purpose\": \"示例函数\", \"params\": [], \"returns\": \"见源码\"}, {\"name\": \"grade_of\", \"purpose\": \"示例函数\", \"params\": [], \"returns\": \"见源码\"}], \"classes\": [\"Student\"], \"flow\": [\"读取源码\", \"按函数和类组织逻辑\", \"返回计算结果\"], \"key_points\": [\"包含函数定义，便于逐段分析\", \"存在边界输入时需要额外校验\"], \"risks\": [\"示例代码可能缺少异常处理\", \"输入类型和取值范围未做严格校验\"], \"dependencies\": [\"标准库\"]}",
+    "doc_draft": "# 代码文档\n\n## 1. 代码概述\n\n本文档由代码分析结果生成，用于说明示例代码的结构、功能和处理逻辑。\n\n## 2. 功能与调用关系\n\n- `__init__()`：示例函数，详见源码。\n- `average()`：示例函数，详见源码。\n- `passed()`：示例函数，详见源码。\n- `calc_sum()`：示例函数，详见源码。\n- `grade_of()`：示例函数，详见源码。\n\n## 3. 核心逻辑说明\n\n代码先读取输入，再按函数或类中的处理逻辑执行，最终返回结果。\n\n## 4. 输入输出与边界情况\n\n- 输入：函数参数或类初始化参数。\n- 输出：计算或处理后的结果。\n- 边界：空输入、非法类型或越界数据需要额外校验。\n\n## 5. 运行方式与示例\n\n```bash\npython examples/sample_code.py\n```\n\n## 6. 潜在问题与改进建议\n\n- 补充异常处理。\n- 补充更完整的测试用例。",
+    "review": {
+      "approved": true,
+      "score": 92,
+      "issues": [],
+      "suggestions": [
+        "可以补充更多调用示例"
+      ]
+    },
+    "final_document": "# 代码文档\n\n## 1. 代码概述\n\n本文档由代码分析结果生成，用于说明示例代码的结构、功能和处理逻辑。\n\n## 2. 功能与调用关系\n\n- `__init__()`：示例函数，详见源码。\n- `average()`：示例函数，详见源码。\n- `passed()`：示例函数，详见源码。\n- `calc_sum()`：示例函数，详见源码。\n- `grade_of()`：示例函数，详见源码。\n\n## 3. 核心逻辑说明\n\n代码先读取输入，再按函数或类中的处理逻辑执行，最终返回结果。\n\n## 4. 输入输出与边界情况\n\n- 输入：函数参数或类初始化参数。\n- 输出：计算或处理后的结果。\n- 边界：空输入、非法类型或越界数据需要额外校验。\n\n## 5. 运行方式与示例\n\n```bash\npython examples/sample_code.py\n```\n\n## 6. 潜在问题与改进建议\n\n- 补充异常处理。\n- 补充更完整的测试用例。",
+    "final_review": {
+      "approved": true,
+      "score": 92,
+      "issues": [],
+      "suggestions": [
+        "可以补充更多调用示例"
+      ]
+    }
+  },
+  "messages": [
+    {
+      "sender": "code_analyst",
+      "recipient": "doc_writer",
+      "kind": "analysis_ready",
+      "payload": {
+        "summary": "示例代码包含若干函数和一个类，核心是围绕输入数据完成计算或状态处理。",
+        "function_count": 5
+      },
+      "iteration": 0,
+      "timestamp": "2026-12-29T09:10:44+08:00"
+    },
+    {
+      "sender": "doc_writer",
+      "recipient": "doc_reviewer",
+      "kind": "document_drafted",
+      "payload": {
+        "chars": 421,
+        "iteration": 0
+      },
+      "iteration": 0,
+      "timestamp": "2026-12-29T09:10:44+08:00"
+    },
+    {
+      "sender": "doc_reviewer",
+      "recipient": "doc_writer",
+      "kind": "review_result",
+      "payload": {
+        "approved": false,
+        "score": 72,
+        "issues": [
+          "缺少对边界情况的说明",
+          "运行示例不够完整"
+        ]
+      },
+      "iteration": 0,
+      "timestamp": "2026-12-29T09:10:44+08:00"
+    },
+    {
+      "sender": "doc_reviewer",
+      "recipient": "orchestrator",
+      "kind": "review_summary",
+      "payload": {
+        "approved": false,
+        "score": 72
+      },
+      "iteration": 0,
+      "timestamp": "2026-12-29T09:10:44+08:00"
+    },
+    {
+      "sender": "doc_writer",
+      "recipient": "doc_reviewer",
+      "kind": "document_drafted",
+      "payload": {
+        "chars": 421,
+        "iteration": 1
+      },
+      "iteration": 1,
+      "timestamp": "2026-12-29T09:10:44+08:00"
+    },
+    {
+      "sender": "doc_reviewer",
+      "recipient": "doc_writer",
+      "kind": "review_result",
+      "payload": {
+        "approved": true,
+        "score": 92,
+        "issues": []
+      },
+      "iteration": 1,
+      "timestamp": "2026-12-29T09:10:44+08:00"
+    },
+    {
+      "sender": "doc_reviewer",
+      "recipient": "orchestrator",
+      "kind": "review_summary",
+      "payload": {
+        "approved": true,
+        "score": 92
+      },
+      "iteration": 1,
+      "timestamp": "2026-12-29T09:10:44+08:00"
+    }
+  ],
+  "events": [
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "workflow_started",
+      "steps": [
+        "analyze",
+        "write",
+        "review"
+      ],
+      "mode": "mock"
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "step_started",
+      "step": "analyze",
+      "agent": "code_analyst",
+      "iteration": 0
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "agent_status",
+      "agent": "code_analyst",
+      "status": "running"
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "agent_started",
+      "agent": "code_analyst"
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "tool_call",
+      "agent": "code_analyst",
+      "tool": "read_file_tool",
+      "path": "C:\\Users\\awjdf\\OneDrive\\Desktop\\2412190703吴家豪\\workflow_mvp\\examples\\sample_code.py"
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "message_sent",
+      "sender": "code_analyst",
+      "recipient": "doc_writer",
+      "kind": "analysis_ready",
+      "iteration": 0
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "agent_status",
+      "agent": "code_analyst",
+      "status": "done"
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "step_finished",
+      "step": "analyze",
+      "agent": "code_analyst",
+      "status": "done",
+      "summary": "完成代码分析：5 个函数，1 个类",
+      "iteration": 0
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "step_started",
+      "step": "write",
+      "agent": "doc_writer",
+      "iteration": 0
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "agent_status",
+      "agent": "doc_writer",
+      "status": "running"
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "agent_started",
+      "agent": "doc_writer",
+      "iteration": 0
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "message_sent",
+      "sender": "doc_writer",
+      "recipient": "doc_reviewer",
+      "kind": "document_drafted",
+      "iteration": 0
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "agent_status",
+      "agent": "doc_writer",
+      "status": "done"
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "step_finished",
+      "step": "write",
+      "agent": "doc_writer",
+      "status": "done",
+      "summary": "生成文档 421 字符",
+      "iteration": 0
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "step_started",
+      "step": "review",
+      "agent": "doc_reviewer",
+      "iteration": 0
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "agent_status",
+      "agent": "doc_reviewer",
+      "status": "running"
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "agent_started",
+      "agent": "doc_reviewer",
+      "iteration": 0
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "message_sent",
+      "sender": "doc_reviewer",
+      "recipient": "doc_writer",
+      "kind": "review_result",
+      "iteration": 0
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "message_sent",
+      "sender": "doc_reviewer",
+      "recipient": "orchestrator",
+      "kind": "review_summary",
+      "iteration": 0
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "agent_status",
+      "agent": "doc_reviewer",
+      "status": "done"
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "step_finished",
+      "step": "review",
+      "agent": "doc_reviewer",
+      "status": "done",
+      "summary": "审查未通过，得分 72",
+      "iteration": 0
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "revision_requested",
+      "iteration": 1,
+      "issues": [
+        "缺少对边界情况的说明",
+        "运行示例不够完整"
+      ]
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "step_routed",
+      "from_step": "review",
+      "to_step": "write",
+      "iteration": 1
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "step_started",
+      "step": "write",
+      "agent": "doc_writer",
+      "iteration": 1
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "agent_status",
+      "agent": "doc_writer",
+      "status": "running"
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "agent_started",
+      "agent": "doc_writer",
+      "iteration": 1
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "message_sent",
+      "sender": "doc_writer",
+      "recipient": "doc_reviewer",
+      "kind": "document_drafted",
+      "iteration": 1
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "agent_status",
+      "agent": "doc_writer",
+      "status": "done"
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "step_finished",
+      "step": "write",
+      "agent": "doc_writer",
+      "status": "done",
+      "summary": "生成文档 421 字符",
+      "iteration": 1
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "step_started",
+      "step": "review",
+      "agent": "doc_reviewer",
+      "iteration": 1
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "agent_status",
+      "agent": "doc_reviewer",
+      "status": "running"
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "agent_started",
+      "agent": "doc_reviewer",
+      "iteration": 1
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "message_sent",
+      "sender": "doc_reviewer",
+      "recipient": "doc_writer",
+      "kind": "review_result",
+      "iteration": 1
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "message_sent",
+      "sender": "doc_reviewer",
+      "recipient": "orchestrator",
+      "kind": "review_summary",
+      "iteration": 1
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "agent_status",
+      "agent": "doc_reviewer",
+      "status": "done"
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "step_finished",
+      "step": "review",
+      "agent": "doc_reviewer",
+      "status": "done",
+      "summary": "审查通过，得分 92",
+      "iteration": 1
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "review_approved",
+      "iteration": 1
+    },
+    {
+      "time": "2026-12-29T09:10:44+08:00",
+      "event": "workflow_completed",
+      "iteration": 1
+    }
+  ]
+}

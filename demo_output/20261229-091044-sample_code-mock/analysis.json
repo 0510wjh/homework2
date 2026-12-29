@@ -1,0 +1,55 @@
+{
+  "summary": "示例代码包含若干函数和一个类，核心是围绕输入数据完成计算或状态处理。",
+  "language": "Python",
+  "functions": [
+    {
+      "name": "__init__",
+      "purpose": "示例函数",
+      "params": [],
+      "returns": "见源码"
+    },
+    {
+      "name": "average",
+      "purpose": "示例函数",
+      "params": [],
+      "returns": "见源码"
+    },
+    {
+      "name": "passed",
+      "purpose": "示例函数",
+      "params": [],
+      "returns": "见源码"
+    },
+    {
+      "name": "calc_sum",
+      "purpose": "示例函数",
+      "params": [],
+      "returns": "见源码"
+    },
+    {
+      "name": "grade_of",
+      "purpose": "示例函数",
+      "params": [],
+      "returns": "见源码"
+    }
+  ],
+  "classes": [
+    "Student"
+  ],
+  "flow": [
+    "读取源码",
+    "按函数和类组织逻辑",
+    "返回计算结果"
+  ],
+  "key_points": [
+    "包含函数定义，便于逐段分析",
+    "存在边界输入时需要额外校验"
+  ],
+  "risks": [
+    "示例代码可能缺少异常处理",
+    "输入类型和取值范围未做严格校验"
+  ],
+  "dependencies": [
+    "标准库"
+  ]
+}
